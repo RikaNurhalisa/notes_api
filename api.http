@@ -1,0 +1,26 @@
+### GET ALL NOTES
+GET http://localhost:3000/notes
+
+### GET NOTE BY ID
+GET http://localhost:3000/notes/1
+
+### CREATE NOTE
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+  "title": "Belajar API",
+  "content": "Hari ini belajar CRUD"
+}
+
+### UPDATE NOTE
+PUT http://localhost:3000/notes/1
+Content-Type: application/json
+
+{
+  "title": "Update Judul",
+  "content": "Update isi catatan"
+}
+
+### DELETE NOTE
+DELETE http://localhost:3000/notes/1
